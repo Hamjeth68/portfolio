@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import LinkedInPost from "../LinkedInPost";
 import Reveal from "../Reveal";
 import Home2 from "./Home2";
+import LoopResearch from "./LoopResearch";
 
 const focusAreas = [
   ["01", "Product engineering", "Turning complex workflows into clear, dependable web and mobile products."],
@@ -68,6 +69,7 @@ const Home: React.FC = () => {
           ))}
         </div>
 
+        <LoopResearch />
         <LinkedInPost />
       </div>
       <Home2 />
